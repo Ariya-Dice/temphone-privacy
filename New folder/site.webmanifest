@@ -1,0 +1,22 @@
+{
+  "name": "TemPhone Privacy Policy",
+  "short_name": "TemPhone",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11101d",
+  "theme_color": "#17152b",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
